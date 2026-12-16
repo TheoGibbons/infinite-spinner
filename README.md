@@ -2,13 +2,20 @@
 
 Infinite Spinner is a lightweight script with no dependencies that draws an animated spinner on a canvas element. The spinner can be customized with various options, such as the speed of rotation, and the color of the lines.
 
-## Installation
+## Install
 
-Simply include the `infinite-spinner.js` file in your project.
+Include `infinite-spinner.js` in your page:
 
 ```html
 <script src="infinite-spinner.js"></script>
 ```
+
+- [Simple demo](https://theogibbons.github.io/infinite-spinner/demo-simple.html) — one spinner
+- [Options demo](https://theogibbons.github.io/infinite-spinner/demo-multiple.html) — several spinners with different options
+
+## Repo
+
+https://github.com/TheoGibbons/infinite-spinner
 
 ## Usage
 
@@ -17,14 +24,6 @@ You can call the `infiniteSpinner()` method to draw the spinner on a canvas elem
 ```javascript
 infiniteSpinner(document.getElementById('myCanvas'));
 ```
-
-## Simple Demo
-
-A simple demo is provided in the [demo-simple.html](https://theogibbons.github.io/infinite-spinner/demo-simple.html) file. You can open this file in your browser to see it in action.
-
-## Complex Demo
-
-A demo displaying different options is provided in the [demo-multiple.html](https://theogibbons.github.io/infinite-spinner/demo-multiple.html) file. You can open this file in your browser to see how to use the different available options.
 
 ## Options
 
@@ -52,9 +51,6 @@ The following options are available:
 - **lineCap**: The shape used for line ends: 'butt', 'round', or 'square'. Default is `'round'`.
 - **arcMaxLength**: The maximum dynamic arc length for the sine wave. (0 ≤ arcMaxLength ≤ 100). Default is `80`.
 
-
-## Links
-- GitHub repository: [https://github.com/TheoGibbons/infinite-spinner](https://github.com/TheoGibbons/infinite-spinner)
 
 ## License
 
